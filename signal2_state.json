@@ -75,6 +75,11 @@
       "message_id": "1545118015409094752",
       "title": "Qwen3.8 Max 0902"
     },
+    "evt_1db1099f5bfa9f8cacf1ec719ccdec05": {
+      "at": "2026-12-03T16:20:32.782859+00:00",
+      "message_id": "1578083528749486242",
+      "title": "Introducing Mistral Crash Dynamics."
+    },
     "evt_208c13134a12c7a71f0b8addaf81b8d6": {
       "at": "2026-09-26T14:21:32.698318+00:00",
       "message_id": "1553411205974990909",
@@ -205,6 +210,11 @@
       "message_id": "1560358867932811368",
       "title": "Timestral-123M"
     },
+    "evt_586c2fa9d1a61effae5f5bad055ae0de": {
+      "at": "2026-12-03T16:20:33.916336+00:00",
+      "message_id": "1578083533833113733",
+      "title": "GLM-5.4 is now available on Mistral Cloud, on day zero."
+    },
     "evt_5c17f4f238368906dd53384067f39c2b": {
       "at": "2026-09-18T06:16:48.374622+00:00",
       "message_id": "1550390114944028774",
@@ -239,6 +249,11 @@
       "at": "2026-09-18T06:16:47.768413+00:00",
       "message_id": "1550390111877726279",
       "title": "Pareto"
+    },
+    "evt_6d263fc6b0bc411d1aaba69e54fe3312": {
+      "at": "2026-12-03T16:20:33.331106+00:00",
+      "message_id": "1578083531396091916",
+      "title": "MiniMax-M4"
     },
     "evt_6dde4a5d3bcf89453ae700d3861e39c0": {
       "at": "2026-09-02T17:26:23.094394+00:00",
