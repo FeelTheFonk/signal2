@@ -240,6 +240,11 @@
       "message_id": "1560358865911025816",
       "title": "flux-3-image-klein-pup"
     },
+    "evt_5d53614904c02d66865fce1176e40611": {
+      "at": "2026-12-08T22:22:31.771504+00:00",
+      "message_id": "1579986564052816035",
+      "title": "Introducing Nano Banana 3 and a fresh new image experience in Gemini"
+    },
     "evt_5d58e81f16464ebeb943888238185f40": {
       "at": "2026-12-02T13:59:56.126030+00:00",
       "message_id": "1577685754786750475",
@@ -499,6 +504,11 @@
       "at": "2026-10-12T22:44:55.646059+00:00",
       "message_id": "1559336091905949747",
       "title": "Muse Wonder Full"
+    },
+    "evt_ed4a5cd7476ed31f731ef16557874891": {
+      "at": "2026-12-08T22:22:32.401861+00:00",
+      "message_id": "1579986566997344336",
+      "title": "Muse Ember 1.1"
     },
     "evt_f1a8cbe052ab322936f3d247511c41ae": {
       "at": "2026-10-16T23:57:07.969676+00:00",
