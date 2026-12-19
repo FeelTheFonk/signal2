@@ -255,6 +255,11 @@
       "message_id": "1578083533833113733",
       "title": "GLM-5.4 is now available on Mistral Cloud, on day zero."
     },
+    "evt_5ad4fa86e391d354a50891ab2390e4ee": {
+      "at": "2026-12-19T01:16:26.453024+00:00",
+      "message_id": "1583654207594958860",
+      "title": "Nemotron-Labs-Cascade-3-30B-A3B"
+    },
     "evt_5c17f4f238368906dd53384067f39c2b": {
       "at": "2026-09-18T06:16:48.374622+00:00",
       "message_id": "1550390114944028774",
