@@ -230,6 +230,11 @@
       "message_id": "1547365944496750664",
       "title": "Claude 2"
     },
+    "evt_4bb0f78b0a7bd14c084d2eba4c643797": {
+      "at": "2026-12-28T20:43:44.877960+00:00",
+      "message_id": "1587209461418823762",
+      "title": "NVIDIA-Nemotron-Labs-Dory2.0-4B-NVFP4-GGUF"
+    },
     "evt_4d45f86e39da1533f1e5ef71acdfc476": {
       "at": "2026-10-16T23:57:07.449934+00:00",
       "message_id": "1560803813206654977",
