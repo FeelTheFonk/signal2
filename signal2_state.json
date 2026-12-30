@@ -160,11 +160,6 @@
       "message_id": "1554208116835360819",
       "title": "Claude Sonnet 5.5"
     },
-    "evt_341eab2233cfcf79cdd1d6721d6edf0b": {
-      "at": "2026-09-01T23:17:26.807943+00:00",
-      "message_id": "1544486371912060989",
-      "title": "Claude Fable 5.1"
-    },
     "evt_351e360ca56d1b420072e5b2d3ceaf11": {
       "at": "2026-12-16T07:50:58.140697+00:00",
       "message_id": "1582666331445268582",
@@ -524,11 +519,6 @@
       "at": "2026-09-28T05:35:57.783983+00:00",
       "message_id": "1554003713989943347",
       "title": "MiniMax-M3.1-Flash-Preview"
-    },
-    "evt_b1e09a62bd63bca5ba8fdc572aa7b97d": {
-      "at": "2026-09-01T23:17:27.326682+00:00",
-      "message_id": "1544486376106623069",
-      "title": "DeepSeek-V4-Flash-Vision-Exp"
     },
     "evt_b2b60c8e42c9fbe513422ea7bd70b69e": {
       "at": "2026-12-17T18:26:08.425160+00:00",
